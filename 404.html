@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#f2ede2">
+  <title>Seite nicht gefunden · Die Begriffsakte</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="tokens.css">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: var(--space-6);
+      background: var(--color-paper);
+      color: var(--color-ink);
+      font-family: var(--font-body);
+    }
+    main { width: min(100%, 46rem); border-block: var(--rule-heavy) solid var(--color-ink); padding-block: var(--space-8); }
+    p:first-child { margin: 0 0 var(--space-4); color: var(--color-accent); font-family: var(--font-mono); }
+    h1 { max-width: 12ch; margin: 0; font-family: var(--font-display); font-size: clamp(3rem, 12vw, 7rem); font-weight: 400; line-height: .9; letter-spacing: -.03em; }
+    p { max-width: 62ch; font-size: var(--text-lg); line-height: var(--line-body); }
+    a { display: inline-flex; min-height: 44px; align-items: center; color: var(--color-accent); font-weight: 700; text-underline-offset: .22em; }
+    a:focus-visible { outline: var(--rule-heavy) solid var(--color-focus); outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <main>
+    <p>404 · Route ohne Beleg</p>
+    <h1>Diese Seite gehört nicht zur Akte.</h1>
+    <p>Die angeforderte Adresse existiert nicht. Kehrt zum Begriffsatlas zurück und setzt eure Leseroute dort fort.</p>
+    <a href="./">Zur Begriffsakte</a>
+  </main>
+</body>
+</html>
